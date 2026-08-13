@@ -100,16 +100,6 @@ curl -X POST http://localhost:5000/api/orders \
   -d '{"restaurant_id":1,"delivery_address":"Hostel Block C, Room 204","items":[{"menu_item_id":1,"quantity":2}]}'
 ```
 
-## What's next (future sessions)
-
-1. **Admin panel** — approve restaurants/menu items, view all orders, manage delivery partners
-2. **Delivery partner app/API** — accept orders, update status, track earnings
-3. **Payment integration** — Razorpay/Cashfree for UPI payments
-4. **OTP-based login** — replace password login with SMS OTP (standard for Indian apps)
-5. **Push notifications** — order status updates via Firebase Cloud Messaging
-6. **Customer mobile app** — React Native app that consumes this API
-7. **Deployment** — host this on Railway/Render (cheap, easy) and connect a domain
-
 ## A note on the business model
 
 Every order in this schema tracks `platform_commission` — money you earn from the *restaurant*, not the student. That's what makes ₹0 delivery fee for students sustainable. Keep an eye on this number as you test: if it doesn't cover your delivery partner payouts + server costs, revisit your commission percentage before launch.
