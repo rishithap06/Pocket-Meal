@@ -102,4 +102,4 @@ curl -X POST http://localhost:5000/api/orders \
 
 ## A note on the business model
 
-Every order in this schema tracks `platform_commission` — money you earn from the *restaurant*, not the student. That's what makes ₹0 delivery fee for students sustainable. Keep an eye on this number as you test: if it doesn't cover your delivery partner payouts + server costs, revisit your commission percentage before launch.
+Every order in this schema tracks `platform_commission` — money you earn from the *restaurant*, not the student. That's what makes ₹0 delivery fee for students sustainable. 
