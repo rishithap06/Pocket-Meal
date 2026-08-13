@@ -5,10 +5,12 @@ const cors = require('cors');
 const authRoutes = require('./routes/authRoutes');
 const restaurantRoutes = require('./routes/restaurantRoutes');
 const orderRoutes = require('./routes/orderRoutes');
+const adminRoutes = require('./routes/adminRoutes');
 
 const app = express();
 
 app.use(cors());
+app.use(express.static('public'));
 app.use(express.json());
 
 // Health check — useful once you deploy, to confirm the server is alive
@@ -19,6 +21,7 @@ app.get('/health', (req, res) => {
 app.use('/api/auth', authRoutes);
 app.use('/api/restaurants', restaurantRoutes);
 app.use('/api/orders', orderRoutes);
+app.use('/api/admin', adminRoutes);
 
 // Catch-all for unmatched routes
 app.use((req, res) => {
